@@ -4,6 +4,19 @@ Obecný HR plugin pro české firmy v Cowork, postavený na pluginu [Human Resou
 
 **Stav: 0.8.1.** Právní snímek z e-Sbírky ze dne 10. 12. 2026 (zákoník práce ve znění účinném od 1. 11. 2026). Předpisy EU (GDPR, AI Act ve znění nařízení 2026/1744, směrnice 2023/970) ověřeny 10. 12. 2026 z Cellaru Úřadu pro publikace, protože EUR-Lex automatické stažení blokuje. Viz [OVERENI.md](OVERENI.md).
 
+## Upozornění
+
+Plugin je komunitní projekt, ne profesionální produkt. Vznikl z praxe a pro praxi, napsal ho autor, který není právník ani HR specialista, a velkou část textu skillů vytvořil jazykový model. Je ve vývojové verzi 0.x: testovaný jen v omezeném rozsahu, v reálném provozu ověřený málo a čekají ho další opravy a ladění.
+
+Co z toho plyne pro použití:
+
+- Výstupy jsou podklady a koncepty. Než je použiješ vůči zaměstnanci nebo uchazeči (smlouva, nabídka, odmítnutí, hodnocení, výpověď), zkontroluje je člověk, a u právních otázek HR, mzdová účetní nebo právník.
+- Citace předpisů pochází z e-Sbírky a EUR-Lex ke dni uvedenému v [OVERENI.md](OVERENI.md). Zákony se mění, plugin to pozná jen při novém ověření.
+- Plugin nedává právní rady a nenahrazuje odborníka. Za rozhodnutí o lidech i za soulad s předpisy (zákoník práce, GDPR, AI Act) odpovídá firma, která plugin používá.
+- Plugin je poskytován „tak, jak je“, bez jakékoli záruky a bez odpovědnosti autora za škodu, v rozsahu podle oddílů 7 a 8 [licence Apache 2.0](LICENSE).
+
+Chyby, nepřesnosti a návrhy hlas přes [issues](https://github.com/Pavlosaa/human-resources-cz/issues). Každé hlášení z reálného použití pomáhá.
+
 ## Kde začít
 
 | Kdo jsi | Co děláš | Čti |
