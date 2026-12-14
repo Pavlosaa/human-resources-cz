@@ -4,13 +4,26 @@ Obecný HR plugin pro české firmy v Cowork, postavený na pluginu [Human Resou
 
 **Stav: 0.8.1.** Právní snímek z e-Sbírky ze dne 10. 12. 2026 (zákoník práce ve znění účinném od 1. 11. 2026). Předpisy EU (GDPR, AI Act ve znění nařízení 2026/1744, směrnice 2023/970) ověřeny 10. 12. 2026 z Cellaru Úřadu pro publikace, protože EUR-Lex automatické stažení blokuje. Viz [OVERENI.md](OVERENI.md).
 
+## Upozornění
+
+Plugin je komunitní projekt, ne profesionální produkt. Vznikl z praxe a pro praxi, napsal ho autor, který není právník ani HR specialista, a velkou část textu skillů vytvořil jazykový model. Je ve vývojové verzi 0.x: testovaný jen v omezeném rozsahu, v reálném provozu ověřený málo a čekají ho další opravy a ladění.
+
+Co z toho plyne pro použití:
+
+- Výstupy jsou podklady a koncepty. Než je použiješ vůči zaměstnanci nebo uchazeči (smlouva, nabídka, odmítnutí, hodnocení, výpověď), zkontroluje je člověk, a u právních otázek HR, mzdová účetní nebo právník.
+- Citace předpisů pochází z e-Sbírky a EUR-Lex ke dni uvedenému v [OVERENI.md](OVERENI.md). Zákony se mění, plugin to pozná jen při novém ověření.
+- Plugin nedává právní rady a nenahrazuje odborníka. Za rozhodnutí o lidech i za soulad s předpisy (zákoník práce, GDPR, AI Act) odpovídá firma, která plugin používá.
+- Plugin je poskytován „tak, jak je“, bez jakékoli záruky a bez odpovědnosti autora za škodu, v rozsahu podle oddílů 7 a 8 [licence Apache 2.0](LICENSE).
+
+Projekt nemá podporu, helpdesk ani garantovanou dobu odpovědi a autor neřeší problémy s konkrétním nasazením. Kdo plugin použije, dělá to na vlastní odpovědnost; když něco nefunguje tak, jak potřebuješ, můžeš si ho podle licence upravit ve vlastní kopii.
+
 ## Kde začít
 
 | Kdo jsi | Co děláš | Čti |
 |---|---|---|
 | Manažer nebo HR, plugin používáš | Nic neinstaluješ ani nenastavuješ. Plugin ti do Cowork přidá admin vaší firmy, ty jen popíšeš situaci nebo napíšeš `/` a vybereš skill. | [MANUAL.md](MANUAL.md) |
 | Zavádíš plugin ve své firmě (admin Cowork, IT) | Z tohoto repozitáře si sestavíš balíček `.plugin` s údaji své firmy a nahraješ ho do Cowork. | [Nasazení ve firmě](#nasazení-ve-firmě) |
-| Upravuješ plugin nebo přispíváš | Měníš skilly, pravidla nebo ověřené předpisy, pouštíš testy a posíláš pull request. | [Právní předpisy](#právní-předpisy-jen-e-sbírka-a-eur-lex), [Sestavení](#sestavení), [Údržba](#údržba) |
+| Upravuješ plugin nebo přispíváš | Měníš skilly, pravidla nebo ověřené předpisy, pouštíš testy a posíláš pull request. | [CONTRIBUTING.md](CONTRIBUTING.md), [Právní předpisy](#právní-předpisy-jen-e-sbírka-a-eur-lex), [Sestavení](#sestavení), [Údržba](#údržba) |
 
 Jak to do sebe zapadá: repozitář je obecný plugin bez údajů konkrétní firmy (firemní údaje v něm jsou `[doplnit: …]`). Údaje firmy (benefity, kontakty, případně vlastní manuál a NOTICE) patří do jedné složky se `skupina.json`; vzory jsou v [`nasazeni/`](nasazeni/). Skript [`sestaveni/sestav.py`](sestaveni/sestav.py) z obojího sestaví soubor `human-resources-cz-<firma>.plugin`, který nahraješ do Cowork. Každá firma si balíček sestavuje sama.
 
@@ -131,6 +144,7 @@ Nová firma: postup je v [Nasazení ve firmě](#nasazení-ve-firmě), krok 1. In
 - Měsíčně `esbirka.py zkontroluj` (stačí metadata). Když hlásí změnu, obnov snímek `esbirka.py snimek`, nech ho zkontrolovat (viz OVERENI.md) a sestav nové balíčky.
 - Hlídat českou transpozici směrnice 2023/970 a AI Act pro HR.
 - Změny zapisovat do [CHANGELOG.md](CHANGELOG.md).
+- Pravidla pro pull requesty jsou v [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Changelog
 
