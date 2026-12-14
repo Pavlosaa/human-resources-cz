@@ -1,0 +1,62 @@
+{
+  "_popis": "Fiktivní skupina dvou firem se sdíleným HR. Vzor konfigurace pro skupinu a pro testy sestavení. Firma přepisuje společné hodnoty, null u firmy znamená převzít společnou hodnotu.",
+  "_vyplnil": null,
+  "_datum": null,
+  "skupina": "Vzorová skupina",
+  "spolecne": {
+    "hrOddeleni": true,
+    "mena": "CZK",
+    "dovolenaTydny": 5,
+    "stravovani": "stravenkový paušál",
+    "penzijniPrispevekKc": 1000,
+    "jednotneOdmenovani": true,
+    "homeOffice": {
+      "povoleno": true,
+      "dnuTydne": 2
+    },
+    "kontakty": {
+      "hr": "HR skupiny, hr@vzorova-skupina.example",
+      "mzdovaUcetni": "mzdové oddělení skupiny",
+      "pravnik": "externí advokátní kancelář"
+    }
+  },
+  "firmy": [
+    {
+      "id": "vyroba",
+      "firma": "Vzorová výroba s.r.o.",
+      "ico": null,
+      "aliasy": [
+        "Výroba"
+      ],
+      "pravniForma": "s.r.o.",
+      "sidlo": "Brno",
+      "pocetZamestnancu": 180,
+      "kolektivniSmlouva": false,
+      "smernice": {
+        "umisteni": "SharePoint, Vzorová výroba, Směrnice"
+      }
+    },
+    {
+      "id": "sluzby",
+      "firma": "Vzorové služby a.s.",
+      "ico": null,
+      "aliasy": [
+        "Služby"
+      ],
+      "pravniForma": "a.s.",
+      "sidlo": "Praha",
+      "pocetZamestnancu": 40,
+      "kolektivniSmlouva": false,
+      "stravovani": "závodní jídelna",
+      "homeOffice": {
+        "dnuTydne": 3
+      },
+      "kontakty": {
+        "mzdovaUcetni": "externí účetní kancelář"
+      },
+      "smernice": {
+        "umisteni": "SharePoint, Vzorové služby, Směrnice"
+      }
+    }
+  ]
+}

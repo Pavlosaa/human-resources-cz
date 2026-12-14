@@ -1,0 +1,16 @@
+{
+  "name": "human-resources-cz",
+  "owner": {
+    "name": "Pavel Vysloužil"
+  },
+  "metadata": {
+    "description": "HR plugin pro české firmy v Cowork a Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "human-resources-cz",
+      "source": "./",
+      "description": "HR plugin pro české firmy podle českého práva; předpisy jen z e-Sbírky a EUR-Lex."
+    }
+  ]
+}

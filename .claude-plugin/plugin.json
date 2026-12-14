@@ -1,0 +1,15 @@
+{
+  "name": "human-resources-cz",
+  "version": "0.8.1",
+  "description": "HR plugin pro české firmy: nabídky a pracovní smlouvy, nástup, pohovory, hodnocení, odměňování a směrnice podle českého práva. Právní předpisy načítá výhradně z e-Sbírky (EU z EUR-Lex).",
+  "author": {
+    "name": "Pavel Vysloužil"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "hr",
+    "cz",
+    "zakonik-prace",
+    "e-sbirka"
+  ]
+}

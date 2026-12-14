@@ -1,0 +1,43 @@
+{
+  "_popis": "Neutrální nastavení jedné firmy (šablona). V balíčku pro firmu nebo skupinu firem ho sestaveni/sestav.py nahradí soubory firem z konfigurace; v repozitáři zůstává bez firemních údajů. null = údaj není vyplněný, skilly si ho nedomýšlejí.",
+  "_vyplnil": null,
+  "_datum": null,
+  "id": "firma",
+  "firma": null,
+  "ico": null,
+  "aliasy": [],
+  "skupina": null,
+  "pravniForma": null,
+  "sidlo": null,
+  "pocetZamestnancu": null,
+  "hrOddeleni": null,
+  "kolektivniSmlouva": null,
+  "mena": "CZK",
+  "dovolenaTydny": null,
+  "stravovani": null,
+  "penzijniPrispevekKc": null,
+  "homeOffice": {
+    "povoleno": null,
+    "dnuTydne": null,
+    "pausal": null
+  },
+  "dalsiBenefity": [],
+  "podily": null,
+  "jednotneOdmenovani": null,
+  "sdileniUchazecu": null,
+  "kontakty": {
+    "hr": null,
+    "vedeni": null,
+    "mzdovaUcetni": null,
+    "pravnik": null,
+    "bozp": null,
+    "pracovnelekarskeSluzby": null
+  },
+  "smernice": {
+    "umisteni": null,
+    "pracovniRad": null,
+    "benefity": null,
+    "cestovniNahrady": null,
+    "homeOffice": null
+  }
+}

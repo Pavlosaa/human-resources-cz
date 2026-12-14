@@ -1,0 +1,48 @@
+{
+  "_popis": "Fiktivní firma s HR oddělením (jedna firma). Slouží jako vzor konfigurace a pro testy sestavení.",
+  "_vyplnil": null,
+  "_datum": null,
+  "skupina": null,
+  "spolecne": {},
+  "firmy": [
+    {
+      "id": "vzorova-firma",
+      "firma": "Vzorová firma",
+      "pravniForma": "s.r.o.",
+      "sidlo": "Brno",
+      "pocetZamestnancu": 120,
+      "hrOddeleni": true,
+      "kolektivniSmlouva": null,
+      "mena": "CZK",
+      "dovolenaTydny": 5,
+      "stravovani": "stravenkový paušál",
+      "penzijniPrispevekKc": 1000,
+      "homeOffice": {
+        "povoleno": true,
+        "dnuTydne": 2,
+        "pausal": null
+      },
+      "dalsiBenefity": [
+        "MultiSport"
+      ],
+      "podily": null,
+      "kontakty": {
+        "hr": "HR oddělení, hr@vzorova-firma.example",
+        "vedeni": "jednatel",
+        "mzdovaUcetni": null,
+        "pravnik": "externí advokátní kancelář",
+        "bozp": null,
+        "pracovnelekarskeSluzby": null
+      },
+      "smernice": {
+        "umisteni": "SharePoint, sekce Směrnice",
+        "pracovniRad": null,
+        "benefity": null,
+        "cestovniNahrady": null,
+        "homeOffice": null
+      },
+      "ico": null,
+      "aliasy": []
+    }
+  ]
+}

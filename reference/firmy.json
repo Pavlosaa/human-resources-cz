@@ -1,0 +1,12 @@
+{
+  "_popis": "Rejstřík firem tohoto balíčku. Skill podle něj určí zaměstnavatele případu (cz-hr-pravidla.md, oddíl 1) a pak čte jen soubor té firmy ve složce firmy/. Sestavuje ho sestaveni/sestav.py, neupravuj ručně.",
+  "skupina": null,
+  "firmy": [
+    {
+      "id": "firma",
+      "firma": null,
+      "ico": null,
+      "aliasy": []
+    }
+  ]
+}

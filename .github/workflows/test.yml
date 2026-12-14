@@ -1,0 +1,29 @@
+name: Testy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Syntaxe hlídače
+        run: sh -n hooks/hr-hlidac.sh
+
+      - name: Testy (konfigurace, oddělení balíčků, e-Sbírka, hlídač)
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Obecný balíček se sestaví
+        run: python3 sestaveni/sestav.py

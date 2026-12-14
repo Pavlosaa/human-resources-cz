@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {"type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/hr-hlidac.sh\" zadani", "timeout": 10}
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {"type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/hr-hlidac.sh\" skill", "timeout": 10}
+        ]
+      },
+      {
+        "matcher": "^mcp__",
+        "hooks": [
+          {"type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/hr-hlidac.sh\" odeslani", "timeout": 10}
+        ]
+      }
+    ]
+  }
+}

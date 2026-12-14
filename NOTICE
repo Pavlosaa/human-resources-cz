@@ -1,0 +1,19 @@
+human-resources-cz
+Copyright (c) 2026 Pavel Vysloužil
+
+Inspirováno a odvozeno z pluginu "human-resources" verze 1.3.0 od Anthropicu
+(https://github.com/anthropics/knowledge-work-plugins, Copyright Anthropic,
+Apache License 2.0), přepracováno pro české právo a praxi.
+
+Změny proti originálu (27. 10. 2026):
+- všechny skilly přeloženy do češtiny a upraveny pro české právo a praxi;
+- draft-offer, onboarding a comp-analysis přepsány;
+- interview-prep, performance-review, people-report a policy-lookup doplněny o mantinely;
+- org-planning a recruiting-pipeline převzaty s drobnými doplňky;
+- ve verzi 0.7.0 (10. 12. 2026) skilly přejmenovány česky: comp-analysis → odmenovani,
+  draft-offer → nabidka-prace, interview-prep → priprava-pohovoru, onboarding → nastup,
+  org-planning → planovani-tymu, people-report → personalni-report,
+  performance-review → hodnoceni-vykonu, policy-lookup → firemni-pravidla,
+  recruiting-pipeline → vyber-uchazecu;
+- přidán skill pravni-overeni, skript scripts/esbirka.py a soubory v reference/;
+- odstraněn .mcp.json (konektory se berou z nastavení Cowork).

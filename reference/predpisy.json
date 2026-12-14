@@ -1,0 +1,1026 @@
+{
+ "popis": "Seznam předpisů a paragrafů, které plugin potřebuje. Texty se stahují jen z e-Sbírky (ČR) a EUR-Lex (EU) skriptem scripts/esbirka.py do pravni-snimek.json. 'tvrzeni' jsou údaje z analýzy (27. 10. 2026, webové zdroje), které je nutné proti snímku ověřit; dokud nejsou ověřené, skilly je NESMÍ uvádět jako platné právo.",
+ "verze": 1,
+ "zeme": "CZ",
+ "predpisy": [
+  {
+   "id": "zp",
+   "zdroj": "esbirka",
+   "cislo": "262/2006",
+   "nazev": "zákon č. 262/2006 Sb., zákoník práce",
+   "paragrafy": [
+    "2",
+    "3",
+    "34",
+    "35",
+    "36",
+    "37",
+    "51",
+    "52",
+    "74",
+    "75",
+    "76",
+    "77",
+    "103",
+    "109",
+    "113",
+    "190a",
+    "211",
+    "212",
+    "213",
+    "316",
+    "317",
+    "111",
+    "346a",
+    "346d",
+    "7",
+    "43a",
+    "305"
+   ],
+   "skilly": [
+    "nabidka-prace",
+    "nastup",
+    "odmenovani",
+    "priprava-pohovoru",
+    "hodnoceni-vykonu",
+    "personalni-report",
+    "firemni-pravidla",
+    "vyber-uchazecu",
+    "planovani-tymu"
+   ],
+   "tvrzeni": [
+    {
+     "id": "zp-2-zavisla",
+     "paragraf": "2",
+     "text": "Závislá práce je práce vykonávaná ve vztahu nadřízenosti zaměstnavatele a podřízenosti zaměstnance, jménem zaměstnavatele, podle jeho pokynů a osobně (odst. 1); za mzdu, plat nebo odměnu, na náklady a odpovědnost zaměstnavatele, v pracovní době na pracovišti zaměstnavatele, popř. jiném dohodnutém místě (odst. 2).",
+     "skilly": [],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01",
+     "odstavec": "1-2"
+    },
+    {
+     "id": "zp-3-vztahy",
+     "paragraf": "3",
+     "text": "Závislá práce může být vykonávána výlučně v základním pracovněprávním vztahu (pracovní poměr, DPP, DPČ), není-li upravena zvláštními předpisy.",
+     "skilly": [],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-34",
+     "paragraf": "34",
+     "text": "Pracovní smlouva musí obsahovat druh práce, místo nebo místa výkonu práce a den nástupu do práce (odst. 1); musí být uzavřena písemně (odst. 2).",
+     "skilly": [
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "odstavec": "1-2",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-35-delka",
+     "paragraf": "35",
+     "text": "Zkušební doba nesmí být delší než 4 měsíce po sobě jdoucí ode dne vzniku pracovního poměru, u vedoucího zaměstnance 8 měsíců (odst. 2); u poměru na dobu určitou nejvýše polovina sjednané doby (odst. 3); prodlužuje se o dny překážek, dovolené a neomluveného zameškání (odst. 5).",
+     "skilly": [
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "odstavec": "2-5",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-35-forma",
+     "paragraf": "35",
+     "text": "Zkušební dobu lze sjednat nejpozději v den vzniku pracovního poměru a musí být sjednána písemně.",
+     "skilly": [
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "odstavec": "1",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-37",
+     "paragraf": "37",
+     "text": "Neobsahuje-li údaje podle odst. 1 písm. a) až k) pracovní smlouva, zaměstnavatel o nich zaměstnance písemně informuje nejpozději do 7 dnů od vzniku pracovního poměru; při nástupu zaměstnance seznámí s pracovním řádem, předpisy BOZP, kolektivní smlouvou a vnitřními předpisy (odst. 5).",
+     "skilly": [
+      "nabidka-prace",
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-51-vypovedni",
+     "paragraf": "51",
+     "text": "Výpovědní doba začíná dnem, v němž byla výpověď doručena druhé smluvní straně; činí nejméně 2 měsíce, u výpovědi podle § 52 písm. f) až h) nejméně 1 měsíc.",
+     "skilly": [
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "odstavec": "1-2",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-52f",
+     "paragraf": "52",
+     "pismeno": "f",
+     "text": "Výpověď pro neuspokojivé pracovní výsledky je možná, jen jestliže byl zaměstnanec v době posledních 12 měsíců písemně vyzván k jejich odstranění a v přiměřené době je neodstranil (§ 52 písm. f). Písm. g) je jiný důvod (porušení povinností; u soustavného méně závažného porušování písemné upozornění na možnost výpovědi v posledních 6 měsících).",
+     "skilly": [
+      "hodnoceni-vykonu"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01",
+     "poznamka": "Analýza uváděla chybně písm. g)."
+    },
+    {
+     "id": "zp-74-77",
+     "paragraf": "74-77",
+     "text": "DPP: rozsah nejvýše 300 hodin v kalendářním roce u téhož zaměstnavatele, započítávají se všechny DPP u něj (§ 75 odst. 1 a 2); v dohodě sjednané práce a doba trvání (§ 75 odst. 3). DPČ: v průměru nejvýše polovina stanovené týdenní pracovní doby, posuzuje se za dobu trvání, nejdéle 52 týdnů (§ 76 odst. 2 a 3); v dohodě práce, rozsah a doba (§ 76 odst. 4). Obě dohody písemně, jedno vyhotovení zaměstnanci (§ 77 odst. 1); pracovní dobu rozvrhnout předem písemně a oznámit nejméně 3 dny předem (§ 74 odst. 2). Odvody z dohod tato tvrzení nepokrývají.",
+     "skilly": [
+      "nabidka-prace",
+      "planovani-tymu"
+     ],
+     "stav": "overeno",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01",
+     "overeno": "2026-12-10"
+    },
+    {
+     "id": "zp-103",
+     "paragraf": "103",
+     "text": "Zaměstnavatel nesmí připustit práci neodpovídající zdravotní způsobilosti (odst. 1 písm. a) a je povinen zajistit školení o předpisech BOZP při nástupu zaměstnance do práce (odst. 2). Požární ochrana (PO) v § 103 není.",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "odstavec": "1-2",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-113",
+     "paragraf": "113",
+     "text": "Zaměstnavatel je povinen před začátkem výkonu práce předat zaměstnanci písemný mzdový výměr, jestliže údaje o způsobu odměňování, termínu a místě výplaty neobsahuje smlouva nebo vnitřní předpis.",
+     "skilly": [
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "odstavec": "4",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-213",
+     "paragraf": "212-213",
+     "text": "Výměra dovolené činí nejméně 4 týdny v kalendářním roce; 5 týdnů jen u zaměstnavatelů podle § 109 odst. 3 (veřejný sektor), viz § 212 odst. 1-2. § 213 upravuje nárok na dovolenou za kalendářní rok (52 týdnů) a poměrnou část (alespoň 4 týdny práce).",
+     "skilly": [
+      "nabidka-prace",
+      "firemni-pravidla"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-316-4",
+     "paragraf": "316",
+     "odstavec": "4",
+     "text": "Zaměstnavatel nesmí vyžadovat informace, které bezprostředně nesouvisejí s výkonem práce, zejména o a) těhotenství, b) rodinných a majetkových poměrech, c) sexuální orientaci, d) původu, e) členství v odborové organizaci, f) členství v politických stranách nebo hnutích, g) příslušnosti k církvi nebo náboženské společnosti, h) trestněprávní bezúhonnosti. Výjimka (věcný důvod v povaze práce a přiměřenost, nebo stanoví-li to zákon) platí jen pro písm. a), b) a h). Informace nesmí získávat ani přes třetí osoby.",
+     "skilly": [
+      "priprava-pohovoru",
+      "vyber-uchazecu"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01",
+     "poznamka": "Od 1. 1. 2027 (znění BUDOUCI v e-Sbírce, ověřeno 10. 12. 2026) přibývá písm. i): existence záznamu v evidenci skutečností důležitých pro práci s dětmi vedené Ministerstvem spravedlnosti. https://e-sbirka.gov.cz/sb/2006/262/2027-01-01"
+    },
+    {
+     "id": "zp-316-monitoring",
+     "paragraf": "316",
+     "text": "Bez závažného důvodu spočívajícího ve zvláštní povaze činnosti zaměstnavatele nesmí zaměstnavatel narušovat soukromí zaměstnance otevřeným nebo skrytým sledováním, odposlechem a záznamem hovorů, kontrolou e-mailu nebo listovních zásilek; je-li takový důvod, musí zaměstnance přímo informovat o rozsahu a způsobu kontroly.",
+     "skilly": [
+      "hodnoceni-vykonu"
+     ],
+     "stav": "overeno",
+     "odstavec": "2-3",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-317",
+     "paragraf": "317, 190a",
+     "text": "Práce na dálku jen na základě písemné dohody (§ 317 odst. 1; výjimka: nařízení podle opatření orgánu veřejné moci, odst. 3). Náhrada nákladů je v § 190a: prokázané náklady, nebo paušální částka za každou započatou hodinu, pokud je písemně sjednána nebo stanovena vnitřním předpisem (odst. 1 a 3); náhradu lze předem písemně vyloučit (odst. 2).",
+     "skilly": [
+      "firemni-pravidla",
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-mlcenlivost-mzda",
+     "paragraf": "346a",
+     "text": "Zaměstnavatel nesmí omezovat zaměstnance v nakládání s informacemi o výši a struktuře jeho mzdy, platu nebo odměny z dohody (§ 346a). Ustanovení je v znění účinném od 1. 6. 2025, ve znění od 1. 1. 2025 ještě není.",
+     "skilly": [
+      "odmenovani",
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01",
+     "overeno": "2026-12-10"
+    },
+    {
+     "id": "zp-smluvni-pokuta",
+     "paragraf": "346d",
+     "text": "Smluvní pokuta smí být ujednána, jen stanoví-li to zákoník práce (§ 346d odst. 7); příklad je konkurenční doložka (§ 310 odst. 3).",
+     "skilly": [
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "odstavec": "7",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01",
+     "overeno": "2026-12-10"
+    },
+    {
+     "id": "zp-7-zamestnavatel",
+     "paragraf": "7",
+     "text": "Zaměstnavatelem je osoba, pro kterou se fyzická osoba zavázala k výkonu závislé práce v základním pracovněprávním vztahu. Zaměstnavatelem je tedy konkrétní firma, ne skupina firem.",
+     "skilly": [
+      "nabidka-prace",
+      "nastup",
+      "firemni-pravidla",
+      "personalni-report",
+      "planovani-tymu",
+      "odmenovani"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01"
+    },
+    {
+     "id": "zp-43a-pridel",
+     "paragraf": "43a",
+     "text": "Dohodu o dočasném přidělení k jinému zaměstnavateli lze uzavřít nejdříve po uplynutí 6 měsíců ode dne vzniku pracovního poměru (odst. 1). Za přidělení se nesmí poskytovat úplata, kromě úhrady nákladů podle odst. 5 (odst. 2). Dohoda musí být písemná a uvádí název zaměstnavatele, k němuž se zaměstnanec přiděluje, den vzniku přidělení, druh a místo výkonu práce a dobu přidělení (odst. 3). Práci řídí zaměstnavatel, k němuž je zaměstnanec přidělen, ale nesmí vůči němu právně jednat jménem přidělujícího zaměstnavatele (odst. 4). Mzdu nebo plat, případně cestovní náhrady poskytuje zaměstnavatel, který zaměstnance přidělil (odst. 5). Pracovní a mzdové podmínky nesmějí být horší než u srovnatelného zaměstnance zaměstnavatele, k němuž je přidělen (odst. 6). Přidělení končí uplynutím sjednané doby, dříve dohodou nebo výpovědí dohody s patnáctidenní výpovědní dobou, vždy písemně (odst. 7). Nelze ho použít na agenturní zaměstnávání (odst. 8).",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01",
+     "odstavec": "1-8"
+    },
+    {
+     "id": "zp-305-vnitrni",
+     "paragraf": "305",
+     "text": "Vnitřní předpis musí být vydán písemně, nesmí být v rozporu s právními předpisy ani vydán se zpětnou účinností (odst. 2). Je závazný pro zaměstnavatele a pro všechny jeho zaměstnance a nabývá účinnosti dnem v něm stanoveným, nejdříve dnem vyhlášení u zaměstnavatele (odst. 3). Směrnice jedné firmy proto nezavazuje zaměstnance jiné firmy ve skupině.",
+     "skilly": [
+      "firemni-pravidla"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/262/2026-11-01",
+     "odstavec": "2-3"
+    }
+   ]
+  },
+  {
+   "id": "antidiskriminacni",
+   "zdroj": "esbirka",
+   "cislo": "198/2009",
+   "nazev": "zákon č. 198/2009 Sb., antidiskriminační zákon",
+   "paragrafy": [
+    "2",
+    "3"
+   ],
+   "skilly": [
+    "odmenovani",
+    "priprava-pohovoru",
+    "hodnoceni-vykonu",
+    "zahajeni-naboru"
+   ],
+   "tvrzeni": [
+    {
+     "id": "ad-2-3",
+     "paragraf": "2",
+     "odstavec": "3",
+     "text": "Přímá diskriminace z důvodu rasy, etnického původu, národnosti, pohlaví, sexuální orientace, věku, zdravotního postižení, náboženského vyznání, víry či světového názoru (a ve vztazích podle předpisů EU o volném pohybu pracovníků i státní příslušnosti); diskriminací z důvodu pohlaví je i diskriminace z důvodu těhotenství, mateřství, otcovství a pohlavní identifikace (odst. 4).",
+     "skilly": [
+      "priprava-pohovoru"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-10-27",
+     "zneni_ucinne_od": "2018-01-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2009/198/2018-01-01"
+    }
+   ]
+  },
+  {
+   "id": "zpou",
+   "zdroj": "esbirka",
+   "cislo": "110/2019",
+   "nazev": "zákon č. 110/2019 Sb., o zpracování osobních údajů",
+   "paragrafy": [],
+   "poznamka": "Paragrafy k určení ve spolupráci s kontrolorem (národní doplnění GDPR).",
+   "skilly": [
+    "personalni-report",
+    "vyber-uchazecu"
+   ],
+   "tvrzeni": []
+  },
+  {
+   "id": "zsz",
+   "zdroj": "esbirka",
+   "cislo": "373/2011",
+   "nazev": "zákon č. 373/2011 Sb., o specifických zdravotních službách",
+   "paragrafy": [
+    "59"
+   ],
+   "skilly": [
+    "nastup"
+   ],
+   "tvrzeni": [
+    {
+     "id": "zsz-vstupni",
+     "paragraf": "59",
+     "odstavec": "1 písm. b), c), d)",
+     "text": "Vstupní lékařskou prohlídku zaměstnavatel zajistí vždy před vznikem pracovního poměru, má-li být uchazeč zařazen k práci v kategorii druhé, druhé rizikové, třetí nebo čtvrté, nebo k práci s činností, pro kterou jsou stanoveny podmínky zdravotní způsobilosti (písm. b) bod 1); u DPP a DPČ jen u práce rizikové (písm. b) bod 2). Kdo se prohlídce, ke které je vyslán, nepodrobí, považuje se za nezpůsobilého (písm. c). U ostatních prací ji zaměstnavatel může vyžadovat; když ji nevyžaduje, považuje se uchazeč za způsobilého, dokud se neprokáže opak (písm. d).",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2011/373/2026-11-01"
+    },
+    {
+     "id": "zsz-vstupni-uhrada",
+     "paragraf": "59",
+     "odstavec": "2",
+     "text": "Vstupní prohlídku hradí uchazeč; zaměstnavatel mu ji uhradí, jestliže s ním uzavře pracovněprávní nebo obdobný vztah, pokud se nedohodli jinak nebo jiný předpis nestanoví jinak. Prohlídku k práci v noci hradí zaměstnavatel vždy.",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2011/373/2026-11-01"
+    }
+   ]
+  },
+  {
+   "id": "ozvz",
+   "zdroj": "esbirka",
+   "cislo": "258/2000",
+   "nazev": "zákon č. 258/2000 Sb., o ochraně veřejného zdraví",
+   "paragrafy": [
+    "37"
+   ],
+   "skilly": [
+    "nastup"
+   ],
+   "tvrzeni": [
+    {
+     "id": "ozvz-kategorie",
+     "paragraf": "37",
+     "odstavec": "1-2",
+     "text": "Práce se podle rizikovosti pro zdraví zařazují do čtyř kategorií (odst. 1). Do druhé kategorie práce zařazuje zaměstnavatel, do třetí a čtvrté rozhoduje orgán ochrany veřejného zdraví na žádost zaměstnavatele podanou do 30 dnů od zahájení prací (odst. 2).",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2000/258/2026-11-01"
+    }
+   ]
+  },
+  {
+   "id": "vyhl-79-2013",
+   "zdroj": "esbirka",
+   "cislo": "79/2013",
+   "nazev": "vyhláška č. 79/2013 Sb., o pracovnělékařských službách",
+   "paragrafy": [],
+   "skilly": [
+    "nastup"
+   ],
+   "tvrzeni": []
+  },
+  {
+   "id": "bozp",
+   "zdroj": "esbirka",
+   "cislo": "309/2006",
+   "nazev": "zákon č. 309/2006 Sb., o zajištění dalších podmínek BOZP",
+   "paragrafy": [],
+   "skilly": [
+    "nastup"
+   ],
+   "tvrzeni": []
+  },
+  {
+   "id": "pojistne-sp",
+   "zdroj": "esbirka",
+   "cislo": "589/1992",
+   "nazev": "zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení",
+   "paragrafy": [
+    "7"
+   ],
+   "skilly": [
+    "nabidka-prace",
+    "odmenovani",
+    "planovani-tymu",
+    "nastup"
+   ],
+   "tvrzeni": [
+    {
+     "id": "odvody-33-8",
+     "paragraf": "7",
+     "text": "Zaměstnavatel platí 24,8 % z vyměřovacího základu na sociální zabezpečení (§ 7 odst. 1 písm. a) zákona 589/1992 Sb.: 2,1 % nemocenské, 21,5 % důchodové, 1,2 % státní politika zaměstnanosti) a dvě třetiny pojistného na zdravotní pojištění 13,5 % (§ 2 odst. 1 zákona 592/1992 Sb., § 9 odst. 2 zákona 48/1997 Sb.), tedy 9 %. Dohromady 33,8 %. U rizikového zaměstnání, zdravotnických záchranářů a hasičů podniku platí vyšší sazby (§ 7 odst. 1 písm. b) a c)). Neověřeno: slevy na pojistném, minimální vyměřovací základ, odvody z DPP pod limitem.",
+     "skilly": [
+      "planovani-tymu",
+      "odmenovani",
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/1992/589/2026-11-01",
+     "poznamka": "Zdroje i https://e-sbirka.gov.cz/sb/1992/592/2026-11-01 a https://e-sbirka.gov.cz/sb/1997/48/2026-11-01. Znění 589/1992 od 1. 1. 2027 má § 7 beze změny.",
+     "overeno": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "pojistne-zp",
+   "zdroj": "esbirka",
+   "cislo": "592/1992",
+   "nazev": "zákon č. 592/1992 Sb., o pojistném na veřejné zdravotní pojištění",
+   "paragrafy": [
+    "2"
+   ],
+   "skilly": [
+    "nabidka-prace",
+    "odmenovani",
+    "planovani-tymu",
+    "nastup"
+   ],
+   "tvrzeni": []
+  },
+  {
+   "id": "zvzp",
+   "zdroj": "esbirka",
+   "cislo": "48/1997",
+   "nazev": "zákon č. 48/1997 Sb., o veřejném zdravotním pojištění",
+   "paragrafy": [
+    "10",
+    "9"
+   ],
+   "skilly": [
+    "nastup"
+   ],
+   "tvrzeni": [
+    {
+     "id": "zp-oznameni-nastupu",
+     "paragraf": "10",
+     "odstavec": "1 písm. a)",
+     "text": "Zaměstnavatel oznámí zdravotní pojišťovně nástup zaměstnance nejpozději do 8 dnů. U zaměstnance činného jen na DPP nebo DPČ se oznámení provádí do 20. dne kalendářního měsíce následujícího po měsíci, v němž se stal plátcem pojistného.",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/1997/48/2026-11-01"
+    }
+   ]
+  },
+  {
+   "id": "nemocenske",
+   "zdroj": "esbirka",
+   "cislo": "187/2006",
+   "nazev": "zákon č. 187/2006 Sb., o nemocenském pojištění",
+   "paragrafy": [
+    "94"
+   ],
+   "skilly": [
+    "nastup"
+   ],
+   "tvrzeni": [
+    {
+     "id": "np-94-oznameni",
+     "paragraf": "94",
+     "text": "Den nástupu zaměstnance oznamuje zaměstnavatel ČSSZ přihlášením do evidence zaměstnanců podle zákona o jednotném měsíčním hlášení zaměstnavatele.",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2006/187/2026-11-01"
+    }
+   ]
+  },
+  {
+   "id": "jmhz",
+   "zdroj": "esbirka",
+   "cislo": "323/2025",
+   "nazev": "zákon č. 323/2025 Sb., o jednotném měsíčním hlášení zaměstnavatele",
+   "paragrafy": [
+    "3",
+    "19"
+   ],
+   "skilly": [
+    "nastup",
+    "nabidka-prace"
+   ],
+   "tvrzeni": [
+    {
+     "id": "jmhz-prihlaska-pred-nastupem",
+     "paragraf": "19",
+     "odstavec": "1 písm. a)",
+     "text": "Zaměstnavatel přihlásí zaměstnance do evidence zaměstnanců (ČSSZ) nejpozději před okamžikem nástupu k výkonu práce, nejdříve 8 dnů před předpokládaným dnem nástupu.",
+     "skilly": [
+      "nastup",
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2025/323/2026-11-01"
+    },
+    {
+     "id": "jmhz-castecne-prihlaseni",
+     "paragraf": "19",
+     "odstavec": "2-3",
+     "text": "Nejde-li o zahraničního zaměstnance, lze ho před nástupem přihlásit jen částečně (jméno, příjmení, rodné příjmení, rodné číslo, místo narození, státní občanství, předpokládaný den nástupu, variabilní symbol zaměstnavatele); ostatní údaje se oznámí do 8 dnů od nástupu (odst. 2). Údaje pro přihlášení smí zaměstnavatel od zaměstnance požadovat už před nástupem a použít jen k tomuto účelu (odst. 3).",
+     "skilly": [
+      "nastup",
+      "nabidka-prace"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2025/323/2026-11-01"
+    },
+    {
+     "id": "jmhz-nenastoupil",
+     "paragraf": "19",
+     "odstavec": "4",
+     "text": "Nenastoupí-li osoba k výkonu práce, oznámí to zaměstnavatel bez zbytečného odkladu, nejpozději do 8 dnů od předpokládaného dne nástupu.",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2025/323/2026-11-01"
+    },
+    {
+     "id": "jmhz-zamestnanec",
+     "paragraf": "3",
+     "odstavec": "1",
+     "text": "Zaměstnancem se pro účely zákona rozumí mj. zaměstnanec podle zákona o nemocenském pojištění, poplatník daně z příjmů ze závislé činnosti a zaměstnanec podle zákoníku práce; přihlášení se proto týká pracovního poměru i DPP a DPČ.",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zneni_ucinne_od": "2026-11-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2025/323/2026-11-01"
+    }
+   ]
+  },
+  {
+   "id": "zdp",
+   "zdroj": "esbirka",
+   "cislo": "586/1992",
+   "nazev": "zákon č. 586/1992 Sb., o daních z příjmů",
+   "paragrafy": [
+    "6"
+   ],
+   "skilly": [
+    "nabidka-prace",
+    "firemni-pravidla"
+   ],
+   "tvrzeni": [
+    {
+     "id": "zdp-6-9-benefity",
+     "paragraf": "6",
+     "odstavec": "9",
+     "text": "Do 31. 12. 2026: nepeněžní plnění z FKSP, sociálního fondu, ze zisku po zdanění nebo na vrub nedaňových nákladů ve formě vzdělávacích či rekreačních zařízení, rekreace, zájezdu, péče o předškolní děti, knihovny, sportovních zařízení, příspěvku na kulturní a sportovní akce a tištěné knihy jsou osvobozena v úhrnu do poloviny průměrné mzdy za zdaňovací období (§ 6 odst. 9 písm. d) bod 2); zdravotní a léčebné služby do výše průměrné mzdy (bod 1).",
+     "skilly": [
+      "nabidka-prace",
+      "firemni-pravidla"
+     ],
+     "stav": "overeno",
+     "zneni_ucinne_od": "2026-08-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/1992/586/2026-08-01",
+     "zmena_od": "2027-01-01",
+     "poznamka": "Od 1. 1. 2027 (znění BUDOUCI, ověřeno 10. 12. 2026): limit poloviny průměrné mzdy u bodu 2 odpadá, přidány společenské akce (osvobozené, jen jsou-li obvyklé a přiměřené); rekreace a zájezd jsou nový bod 3 s limitem 20 000 Kč za rok; nový bod 4 (sociální služby). https://e-sbirka.gov.cz/sb/1992/586/2027-01-01",
+     "overeno": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "zamestnanost",
+   "zdroj": "esbirka",
+   "cislo": "435/2004",
+   "nazev": "zákon č. 435/2004 Sb., o zaměstnanosti",
+   "paragrafy": [
+    "4",
+    "5",
+    "12",
+    "139",
+    "140",
+    "87",
+    "88",
+    "102"
+   ],
+   "skilly": [
+    "nastup",
+    "zahajeni-naboru"
+   ],
+   "tvrzeni": [
+    {
+     "id": "zam-informacni-karta",
+     "paragraf": "87-88, 102",
+     "text": "Nástup a skončení občana EU, jeho rodinného příslušníka a cizince (s povolením k zaměstnání, zaměstnaneckou, modrou kartou i bez povolení) oznamuje zaměstnavatel krajské pobočce Úřadu práce prostřednictvím jednotného měsíčního hlášení (§ 87). U cizince s povolením nebo kartou hlásí i nenastoupení a předčasné skončení, do 10 dnů (u karty nenastoupení do 45 dnů) (§ 88). Zaměstnavatel vede evidenci těchto osob a uchovává kopie dokladů o oprávněnosti pobytu po dobu zaměstnání a 3 roky po skončení (§ 102 odst. 2 a 3).",
+     "skilly": [
+      "nastup"
+     ],
+     "stav": "overeno",
+     "zneni_ucinne_od": "2026-07-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2004/435/2026-07-01",
+     "poznamka": "§ 87, 88 a 102 se ve znění od 1. 1. 2027 nemění.",
+     "overeno": "2026-12-10"
+    },
+    {
+     "id": "zam-5e-nelegalni",
+     "paragraf": "5",
+     "text": "Nelegální prací je práce se znaky závislé práce podle § 2 odst. 1 ZP konaná fyzickou osobou mimo pracovněprávní vztah (pokud to jiné předpisy neumožňují).",
+     "skilly": [],
+     "stav": "overeno",
+     "overeno": "2026-10-27",
+     "zneni_ucinne_od": "2026-07-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2004/435/2026-07-01",
+     "pismeno": "e",
+     "bod": "1"
+    },
+    {
+     "id": "zam-140-pokuta",
+     "paragraf": "140",
+     "text": "Právnická nebo podnikající fyzická osoba, která umožní výkon nelegální práce podle § 5 písm. e) bodu 1, se dopustí přestupku (odst. 1 písm. c); pokuta do 10 000 000 Kč, nejméně 50 000 Kč (odst. 4 písm. f); lze uložit i zákaz činnosti až na 2 roky a zveřejnění rozhodnutí (odst. 5, 6).",
+     "skilly": [],
+     "stav": "overeno",
+     "overeno": "2026-10-27",
+     "zneni_ucinne_od": "2026-07-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2004/435/2026-07-01"
+    },
+    {
+     "id": "zam-139-pokuta",
+     "paragraf": "139",
+     "text": "Fyzická osoba, která koná nelegální práci, se dopustí přestupku (odst. 1 písm. c); pokuta do 100 000 Kč (odst. 3 písm. c).",
+     "skilly": [],
+     "stav": "overeno",
+     "overeno": "2026-10-27",
+     "zneni_ucinne_od": "2026-07-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2004/435/2026-07-01"
+    },
+    {
+     "id": "zam-4-rovne",
+     "paragraf": "4",
+     "odstavec": "2",
+     "text": "Při uplatňování práva na zaměstnání je zakázána jakákoliv diskriminace; právo na zaměstnání nelze odepřít z důvodu pohlaví, sexuální orientace, rasového nebo etnického původu, národnosti, státního občanství, sociálního původu, rodu, jazyka, zdravotního stavu, věku, náboženství či víry, majetku, manželského a rodinného stavu a vztahu nebo povinností k rodině, politického nebo jiného smýšlení, členství a činnosti v politických stranách, hnutích, odborových organizacích nebo organizacích zaměstnavatelů; diskriminace z důvodu těhotenství, mateřství, otcovství nebo pohlavní identifikace je diskriminací z důvodu pohlaví.",
+     "skilly": [
+      "zahajeni-naboru"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-10-31",
+     "zneni_ucinne_od": "2026-07-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2004/435/2026-07-01"
+    },
+    {
+     "id": "zam-12-nabidky",
+     "paragraf": "12",
+     "text": "Odst. 1: zakázáno činit nabídky zaměstnání, které a) mají diskriminační charakter, b) nejsou v souladu s pracovněprávními nebo služebními předpisy, c) odporují dobrým mravům. Odst. 2: při výběru nesmí zaměstnavatel vyžadovat informace o národnosti, rasovém nebo etnickém původu, politických postojích, členství v odborech, náboženství, filozofickém přesvědčení, sexuální orientaci (není-li to v souladu se zvláštním předpisem), informace odporující dobrým mravům a osobní údaje, které neslouží k plnění zákonných povinností; na žádost uchazeče musí prokázat potřebnost údaje; hlediska výběru musí zaručovat rovné příležitosti.",
+     "skilly": [
+      "zahajeni-naboru"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-10-31",
+     "zneni_ucinne_od": "2026-07-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2004/435/2026-07-01"
+    }
+   ]
+  },
+  {
+   "id": "minimalni-mzda",
+   "zdroj": "esbirka-rucne",
+   "cislo": null,
+   "nazev": "minimální mzda: § 111 zákoníku práce a sdělení MPSV vyhlašované každoročně ve Sbírce (pro 2026 č. 356/2025 Sb., pro 2027 č. 171/2026 Sb.)",
+   "paragrafy": [],
+   "skilly": [
+    "nabidka-prace",
+    "odmenovani"
+   ],
+   "tvrzeni": [
+    {
+     "id": "mm-2026",
+     "text": "Minimální mzda pro rok 2026 při 40 hodinách týdně: 22 400 Kč měsíčně, 134,40 Kč za hodinu (sdělení MPSV č. 356/2025 Sb., bod 1). Mzda ani odměna z dohody nesmí být nižší (§ 111 odst. 1 ZP).",
+     "skilly": [
+      "nabidka-prace",
+      "odmenovani"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2025/356",
+     "plati_do": "2026-12-31"
+    },
+    {
+     "id": "mm-2027",
+     "text": "Minimální mzda pro rok 2027 při 40 hodinách týdně: 24 900 Kč měsíčně, 148,30 Kč za hodinu (sdělení MPSV č. 171/2026 Sb., bod 1).",
+     "skilly": [
+      "nabidka-prace",
+      "odmenovani"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/171",
+     "plati_od": "2027-01-01"
+    }
+   ],
+   "poznamka": "Od 2025 se minimální mzda nevyhlašuje nařízením vlády, ale sdělením MPSV podle § 111 odst. 7 písm. b) ZP. Sdělení skript e-Sbírky nestahuje (cesta /sb/RRRR/Č bez data účinnosti); ověřeno ručně přes sbr-cache 10. 12. 2026."
+  },
+  {
+   "id": "oz",
+   "zdroj": "esbirka",
+   "cislo": "89/2012",
+   "nazev": "zákon č. 89/2012 Sb., občanský zákoník",
+   "paragrafy": [
+    "2430",
+    "2586",
+    "2587"
+   ],
+   "skilly": [
+    "vyberove-rizeni-dodavatel"
+   ],
+   "tvrzeni": [
+    {
+     "id": "oz-2586-dilo",
+     "paragraf": "2586",
+     "text": "Smlouvou o dílo se zhotovitel zavazuje provést na svůj náklad a nebezpečí pro objednatele dílo a objednatel se zavazuje dílo převzít a zaplatit cenu (odst. 1). Dílem je i činnost s jiným výsledkem (§ 2587).",
+     "skilly": [
+      "vyberove-rizeni-dodavatel"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-10-27",
+     "zneni_ucinne_od": "2026-01-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2012/89/2026-01-01"
+    },
+    {
+     "id": "oz-2430-prikaz",
+     "paragraf": "2430",
+     "text": "Příkazní smlouvou se příkazník zavazuje obstarat záležitost příkazce.",
+     "skilly": [
+      "vyberove-rizeni-dodavatel"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-10-27",
+     "zneni_ucinne_od": "2026-01-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2012/89/2026-01-01"
+    }
+   ]
+  },
+  {
+   "id": "az",
+   "zdroj": "esbirka",
+   "cislo": "121/2000",
+   "nazev": "zákon č. 121/2000 Sb., autorský zákon",
+   "paragrafy": [
+    "58",
+    "61"
+   ],
+   "skilly": [
+    "vyberove-rizeni-dodavatel"
+   ],
+   "tvrzeni": [
+    {
+     "id": "az-58-zamestnanecke",
+     "paragraf": "58",
+     "text": "U díla vytvořeného ke splnění povinností z pracovněprávního vztahu vykonává majetková práva zaměstnavatel (zaměstnanecké dílo), není-li sjednáno jinak.",
+     "skilly": [
+      "vyberove-rizeni-dodavatel"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-10-27",
+     "zneni_ucinne_od": "2025-07-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2000/121/2025-07-01",
+     "odstavec": "1"
+    },
+    {
+     "id": "az-61-objednavka",
+     "paragraf": "61",
+     "text": "U díla vytvořeného na základě smlouvy o dílo platí, že autor poskytl licenci jen k účelu vyplývajícímu ze smlouvy, není-li sjednáno jinak; nad tento rámec je třeba licenční smlouva (odst. 1). Autor může dílo sám užít a poskytnout licenci jinému, není-li to v rozporu s oprávněnými zájmy objednatele (odst. 2).",
+     "skilly": [
+      "vyberove-rizeni-dodavatel"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-10-27",
+     "zneni_ucinne_od": "2025-07-01",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2000/121/2025-07-01",
+     "odstavec": "1-2"
+    }
+   ]
+  },
+  {
+   "id": "gdpr",
+   "zdroj": "eurlex",
+   "celex": "32016R0679",
+   "nazev": "nařízení (EU) 2016/679 (GDPR)",
+   "clanky": [
+    "5",
+    "6",
+    "9",
+    "13",
+    "22"
+   ],
+   "skilly": [
+    "personalni-report",
+    "vyber-uchazecu",
+    "nastup",
+    "hodnoceni-vykonu"
+   ],
+   "tvrzeni": [
+    {
+     "id": "gdpr-9",
+     "clanek": "9",
+     "text": "Údaje, které vypovídají o rasovém či etnickém původu (a dále politické názory, náboženské vyznání či filozofické přesvědčení, členství v odborech, genetické a biometrické údaje k jedinečné identifikaci, zdravotní stav, sexuální život a orientace), jsou zvláštní kategorie osobních údajů; jejich zpracování je zakázáno (čl. 9 odst. 1), pokud nenastane výjimka z odst. 2, např. plnění povinností v pracovním právu podle práva EU nebo členského státu (písm. b) nebo výslovný souhlas (písm. a).",
+     "skilly": [
+      "personalni-report"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zdroj": "Cellar Úřadu pro publikace, CELEX 02016R0679-20160504",
+     "odkaz": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "id": "gdpr-22",
+     "clanek": "22",
+     "text": "Subjekt údajů má právo nebýt předmětem rozhodnutí založeného výhradně na automatizovaném zpracování, včetně profilování, které má pro něj právní účinky nebo se ho obdobným způsobem významně dotýká (čl. 22 odst. 1). Neplatí, je-li rozhodnutí nezbytné k uzavření nebo plnění smlouvy, povolené právem EU nebo členského státu, nebo založené na výslovném souhlasu (odst. 2); u smlouvy a souhlasu musí správce zajistit nejméně právo na lidský zásah, vyjádřit názor a napadnout rozhodnutí (odst. 3).",
+     "skilly": [
+      "priprava-pohovoru",
+      "hodnoceni-vykonu"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zdroj": "Cellar Úřadu pro publikace, CELEX 02016R0679-20160504",
+     "odkaz": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:02016R0679-20160504",
+     "poznamka": "Původní formulace „zákaz“ zjednodušovala: čl. 22 je formulován jako právo subjektu údajů s výjimkami."
+    }
+   ]
+  },
+  {
+   "id": "ai-act",
+   "zdroj": "eurlex",
+   "celex": "32024R1689",
+   "nazev": "nařízení (EU) 2024/1689 (AI Act), ve znění nařízení (EU) 2026/1744",
+   "clanky": [
+    "4",
+    "6",
+    "113",
+    "příloha III"
+   ],
+   "poznamka": "Ověřeno 10. 12. 2026 v konsolidovaném znění 02024R1689-20260727 (po nařízení (EU) 2026/1744) z Cellaru Úřadu pro publikace; data použitelnosti i v závazném znění 32026R1744.",
+   "skilly": [
+    "priprava-pohovoru",
+    "hodnoceni-vykonu",
+    "vyber-uchazecu"
+   ],
+   "tvrzeni": [
+    {
+     "id": "ai-priloha-iii-4",
+     "clanek": "6",
+     "text": "Vysoce rizikové jsou systémy AI určené k náboru nebo výběru fyzických osob (cílené nabídky zaměstnání, analýza a třídění žádostí, hodnocení uchazečů) a k rozhodování o podmínkách pracovněprávních vztahů, postupu v zaměstnání nebo jejich ukončení, k přidělování úkolů podle individuálního chování nebo osobnostních rysů a ke sledování a hodnocení výkonnosti a chování (příloha III bod 4 ve spojení s čl. 6 odst. 2; výjimky čl. 6 odst. 3, které neplatí při profilování). Povinnosti kapitoly III oddílů 1 až 3 se na ně použijí ode dne 2. 12. 2027 (čl. 113 písm. c) bod i) ve znění nařízení (EU) 2026/1744).",
+     "skilly": [
+      "priprava-pohovoru",
+      "hodnoceni-vykonu"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zdroj": "Cellar Úřadu pro publikace, CELEX 02024R1689-20260727",
+     "odkaz": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:02024R1689-20260727",
+     "poznamka": "Datum 2. 12. 2027 ověřeno i v závazném znění nařízení (EU) 2026/1744 v Úředním věstníku (čl. 113 třetí pododstavec písm. c)."
+    },
+    {
+     "id": "ai-4",
+     "clanek": "4",
+     "text": "Čl. 4 (gramotnost v oblasti AI) se použije od 2. 2. 2025 (čl. 113 písm. a). Po nařízení (EU) 2026/1744 zní: poskytovatelé a zavádějící subjekty „přijímají opatření na podporu zlepšení gramotnosti v oblasti AI“ u zaměstnanců a dalších osob, které systémy AI jejich jménem provozují a používají; nemusí zaručovat konkrétní úroveň gramotnosti jednotlivců.",
+     "skilly": [],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zdroj": "Cellar Úřadu pro publikace, CELEX 02024R1689-20260727",
+     "odkaz": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:02024R1689-20260727",
+     "poznamka": "Povinnost platí, ale omnibus ji zmírnil; původní tvrzení neříkalo, v jakém rozsahu."
+    }
+   ]
+  },
+  {
+   "id": "smernice-2023-970",
+   "zdroj": "eurlex",
+   "celex": "32023L0970",
+   "nazev": "směrnice (EU) 2023/970 o transparentnosti odměňování",
+   "clanky": [
+    "5",
+    "7",
+    "9",
+    "19",
+    "34"
+   ],
+   "poznamka": "Lhůta pro transpozici uplynula 7. 6. 2026. V zákoníku práce ve znění účinném od 1. 11. 2026 (e-Sbírka, kontrolováno 10. 12. 2026) transpozice není; jiný transpoziční předpis nebyl hledán. Do vyhlášení v e-Sbírce uvádět jen jako směrnici EU, ne jako závaznou povinnost v ČR.",
+   "skilly": [
+    "odmenovani",
+    "nabidka-prace",
+    "vyber-uchazecu",
+    "personalni-report"
+   ],
+   "tvrzeni": [
+    {
+     "id": "sm-transpozice",
+     "clanek": "34",
+     "text": "Členské státy uvedou předpisy nezbytné pro soulad se směrnicí v účinnost do 7. 6. 2026 (čl. 34 odst. 1).",
+     "skilly": [],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zdroj": "Cellar Úřadu pro publikace, CELEX 32023L0970",
+     "odkaz": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32023L0970"
+    },
+    {
+     "id": "sm-5",
+     "clanek": "5",
+     "text": "Uchazeči mají právo obdržet od potenciálního zaměstnavatele informaci o počátečním platu pro danou pozici nebo jeho rozpětí (podle objektivních, genderově neutrálních kritérií) a případně o ustanoveních kolektivní smlouvy, a to tak, aby bylo zajištěno informované jednání o odměně, například v inzerátu, před pohovorem nebo jinak (čl. 5 odst. 1). Zaměstnavatel se nesmí ptát na historii odměňování (odst. 2). Inzeráty a názvy pozic mají být genderově neutrální (odst. 3). Jde o směrnici: v ČR zavazuje až transpoziční zákon.",
+     "skilly": [
+      "nabidka-prace",
+      "vyber-uchazecu"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zdroj": "Cellar Úřadu pro publikace, CELEX 32023L0970",
+     "odkaz": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32023L0970"
+    },
+    {
+     "id": "sm-9-zpravy",
+     "clanek": "9",
+     "text": "Zprávu o rozdílech v odměňování žen a mužů (údaje podle odst. 1 písm. a) až g)) poskytují zaměstnavatelé s 250 a více pracovníky do 7. 6. 2027 a pak každoročně (odst. 2), se 150 až 249 pracovníky do 7. 6. 2027 a pak každé tři roky (odst. 3), se 100 až 149 pracovníky do 7. 6. 2031 a pak každé tři roky (odst. 4). Práh se vztahuje k počtu pracovníků zaměstnavatele, ne skupiny. Jde o směrnici: v ČR zavazuje až transpoziční zákon.",
+     "skilly": [
+      "personalni-report",
+      "odmenovani"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zdroj": "Cellar Úřadu pro publikace, CELEX 32023L0970",
+     "odkaz": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32023L0970"
+    },
+    {
+     "id": "sm-19-jediny-zdroj",
+     "clanek": "19",
+     "text": "Při posuzování, zda ženy a muži vykonávají stejnou práci nebo práci stejné hodnoty, se srovnání neomezuje na pracovníky stejného zaměstnavatele, ale rozšiřuje se na jediný zdroj, který stanoví podmínky odměňování; jediný zdroj existuje, pokud stanovuje složky odměny relevantní pro srovnání (odst. 1). Srovnání se neomezuje na současně zaměstnané pracovníky (odst. 2). Jde o směrnici: v ČR zavazuje až transpoziční zákon.",
+     "skilly": [
+      "odmenovani"
+     ],
+     "stav": "overeno",
+     "overeno": "2026-12-10",
+     "zdroj": "Cellar Úřadu pro publikace, CELEX 32023L0970",
+     "odkaz": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32023L0970"
+    }
+   ]
+  }
+ ]
+}
