@@ -23,7 +23,7 @@ Projekt nemá podporu, helpdesk ani garantovanou dobu odpovědi a autor neřeš�
 |---|---|---|
 | Manažer nebo HR, plugin používáš | Nic neinstaluješ ani nenastavuješ. Plugin ti do Cowork přidá admin vaší firmy, ty jen popíšeš situaci nebo napíšeš `/` a vybereš skill. | [MANUAL.md](MANUAL.md) |
 | Zavádíš plugin ve své firmě (admin Cowork, IT) | Z tohoto repozitáře si sestavíš balíček `.plugin` s údaji své firmy a nahraješ ho do Cowork. | [Nasazení ve firmě](#nasazení-ve-firmě) |
-| Upravuješ plugin nebo přispíváš | Měníš skilly, pravidla nebo ověřené předpisy, pouštíš testy a posíláš pull request. | [Právní předpisy](#právní-předpisy-jen-e-sbírka-a-eur-lex), [Sestavení](#sestavení), [Údržba](#údržba) |
+| Upravuješ plugin nebo přispíváš | Měníš skilly, pravidla nebo ověřené předpisy, pouštíš testy a posíláš pull request. | [CONTRIBUTING.md](CONTRIBUTING.md), [Právní předpisy](#právní-předpisy-jen-e-sbírka-a-eur-lex), [Sestavení](#sestavení), [Údržba](#údržba) |
 
 Jak to do sebe zapadá: repozitář je obecný plugin bez údajů konkrétní firmy (firemní údaje v něm jsou `[doplnit: …]`). Údaje firmy (benefity, kontakty, případně vlastní manuál a NOTICE) patří do jedné složky se `skupina.json`; vzory jsou v [`nasazeni/`](nasazeni/). Skript [`sestaveni/sestav.py`](sestaveni/sestav.py) z obojího sestaví soubor `human-resources-cz-<firma>.plugin`, který nahraješ do Cowork. Každá firma si balíček sestavuje sama.
 
@@ -144,6 +144,7 @@ Nová firma: postup je v [Nasazení ve firmě](#nasazení-ve-firmě), krok 1. In
 - Měsíčně `esbirka.py zkontroluj` (stačí metadata). Když hlásí změnu, obnov snímek `esbirka.py snimek`, nech ho zkontrolovat (viz OVERENI.md) a sestav nové balíčky.
 - Hlídat českou transpozici směrnice 2023/970 a AI Act pro HR.
 - Změny zapisovat do [CHANGELOG.md](CHANGELOG.md).
+- Pravidla pro pull requesty jsou v [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Changelog
 
