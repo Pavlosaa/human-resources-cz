@@ -83,13 +83,12 @@ Potřebuješ Python 3 (stačí standardní knihovna) a přístup admina ke Cowor
    python3 sestaveni/sestav.py --konfigurace nasazeni/nase-firma              # vznikne dist/human-resources-cz-nase-firma.plugin
    ```
    Jen na vyzkoušení stačí `python3 sestaveni/sestav.py` bez konfigurace: obecný balíček `dist/human-resources-cz.plugin` s `[doplnit: …]` místo firemních údajů.
-4. Je-li v organizaci starší verze pluginu, nejdřív ji odeber. Plugin má ve všech verzích stejný název, takže by vedle sebe vznikly dvě kopie (druhá s příponou `-2`).
-5. V Cowork otevři Organization settings → Plugins & skills, nahraj soubor a nastav, kterým lidem se plugin rozdá. Nasazuj přes organizaci, ne jen do vlastního účtu: jen tak je zajištěné, že běží hlídač HR kroků (viz [CONNECTORS.md](CONNECTORS.md)).
-6. Povol síťový přístup na `e-sbirka.gov.cz`, `eur-lex.europa.eu` a `publications.europa.eu`. Bez nich plugin funguje dál, právní údaje ale čte jen ze snímku v balíčku (ověřený k datu uvedenému nahoře ve Stavu) a aktuálnost nepotvrdí.
-7. U odesílacích nástrojů konektorů (e-mail, Teams, Slack, LinkedIn) nech nastavené „vždy se ptát“.
-8. Lidem, kterým plugin rozdáš, pošli manuál. Je v balíčku jako `MANUAL.md`.
+4. V Cowork otevři Organization settings → Plugins & skills, zvol Add → Upload a plugin, nahraj soubor a nastav, kterým lidem se plugin rozdá. Nasazuj přes organizaci, ne jen do vlastního účtu: jen tak je zajištěné, že běží hlídač HR kroků (viz [CONNECTORS.md](CONNECTORS.md)).
+5. Povol síťový přístup na `e-sbirka.gov.cz`, `eur-lex.europa.eu` a `publications.europa.eu`. Bez nich plugin funguje dál, právní údaje ale čte jen ze snímku v balíčku (ověřený k datu uvedenému nahoře ve Stavu) a aktuálnost nepotvrdí.
+6. U odesílacích nástrojů konektorů (e-mail, Teams, Slack, LinkedIn) nech nastavené „vždy se ptát“.
+7. Lidem, kterým plugin rozdáš, pošli manuál. Je v balíčku jako `MANUAL.md`.
 
-Novou verzi nasadíš stejně: stáhni aktuální repozitář, sestav balíček ze své složky znovu (krok 3) a zopakuj kroky 4 a 5.
+Novou verzi nasadíš stejně: stáhni aktuální repozitář, sestav balíček ze své složky znovu (krok 3) a nahraj ho (krok 4). Starou verzi předem neodebírej. Cowork uloží balíček se stejným názvem jako novou verzi téhož pluginu a starší nechá v historii verzí ([návod Anthropicu](https://support.claude.com/en/articles/13837433-manage-cowork-plugins-for-your-organization)). Pokud jsi někdy vrátil starší verzi (Revert to this version), lidé na ní zůstanou i po nahrání nové, dokud novou neoznačíš Make this the current version.
 
 Obecnou verzi bez firemních údajů jde v Claude Code (2.1.275 a novější) nainstalovat přímo z repozitáře, bez sestavování:
 
