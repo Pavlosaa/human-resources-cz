@@ -6,7 +6,7 @@ Plugin pomáhá s náborem, nástupem, hodnocením i odměnami: připraví podkl
 
 Tento manuál je obecný. Firma, která plugin nasazuje, může mít vlastní verzi manuálu s konkrétními rolemi a kontakty.
 
-Plugin je komunitní projekt ve vývojové verzi, ne profesionální nástroj, a jeho autor není právník. Co plugin připraví, ber jako koncept: před použitím vůči zaměstnanci nebo uchazeči ho zkontroluj, u právních otázek s HR nebo právníkem. Plugin je bez záruky, za rozhodnutí o lidech odpovídá firma. Podrobnosti v README v části Upozornění.
+Plugin je komunitní projekt ve vývojové verzi, ne profesionální nástroj, a jeho autor není právník. Co plugin připraví, ber jako koncept: před použitím vůči zaměstnanci nebo uchazeči ho zkontroluj, u právních otázek s HR nebo právníkem. Plugin je bez záruky a bez podpory, za rozhodnutí o lidech odpovídá firma. S problémy se obracej na admina, který plugin ve vaší firmě nasadil, ne na autora. Podrobnosti v README v části Upozornění.
 
 ## Kdo dělá to, co plugin označí „HR“
 

@@ -15,7 +15,7 @@ Co z toho plyne pro použití:
 - Plugin nedává právní rady a nenahrazuje odborníka. Za rozhodnutí o lidech i za soulad s předpisy (zákoník práce, GDPR, AI Act) odpovídá firma, která plugin používá.
 - Plugin je poskytován „tak, jak je“, bez jakékoli záruky a bez odpovědnosti autora za škodu, v rozsahu podle oddílů 7 a 8 [licence Apache 2.0](LICENSE).
 
-Chyby, nepřesnosti a návrhy hlas přes [issues](https://github.com/Pavlosaa/human-resources-cz/issues). Každé hlášení z reálného použití pomáhá.
+Projekt nemá podporu, helpdesk ani garantovanou dobu odpovědi a autor neřeší problémy s konkrétním nasazením. Kdo plugin použije, dělá to na vlastní odpovědnost; když něco nefunguje tak, jak potřebuješ, můžeš si ho podle licence upravit ve vlastní kopii.
 
 ## Kde začít
 
