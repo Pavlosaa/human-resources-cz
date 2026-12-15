@@ -1,0 +1,48 @@
+{
+  "_popis": "Fiktivní malá firma bez HR oddělení (jedna firma). HR agendu řeší jednatel s externí mzdovou účetní a advokátem. Slouží jako vzor konfigurace a pro testy sestavení.",
+  "_vyplnil": null,
+  "_datum": null,
+  "skupina": null,
+  "spolecne": {},
+  "firmy": [
+    {
+      "id": "vzorova-dilna",
+      "firma": "Vzorová dílna s.r.o.",
+      "pravniForma": "s.r.o.",
+      "sidlo": "Olomouc",
+      "pocetZamestnancu": 18,
+      "hrOddeleni": false,
+      "kolektivniSmlouva": false,
+      "mena": "CZK",
+      "dovolenaTydny": 4,
+      "stravovani": "stravenkový paušál",
+      "penzijniPrispevekKc": null,
+      "homeOffice": {
+        "povoleno": false,
+        "dnuTydne": null,
+        "pausal": null
+      },
+      "dalsiBenefity": [],
+      "podily": null,
+      "kontakty": {
+        "hr": null,
+        "vedeni": "jednatel, jednatel@vzorova-dilna.example",
+        "mzdovaUcetni": "externí účetní kancelář",
+        "pravnik": "externí advokát na objednávku",
+        "bozp": "externí osoba odborně způsobilá v prevenci rizik",
+        "pracovnelekarskeSluzby": null
+      },
+      "smernice": {
+        "umisteni": "sdílená složka Směrnice na firemním disku",
+        "pracovniRad": null,
+        "benefity": null,
+        "cestovniNahrady": null,
+        "homeOffice": null
+      },
+      "ico": null,
+      "aliasy": [
+        "Dílna"
+      ]
+    }
+  ]
+}

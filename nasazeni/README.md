@@ -5,6 +5,7 @@ Vzory pro toho, kdo plugin ve firmě nebo skupině firem zavádí. Postup krok z
 | Složka | Firmy | Obsah |
 |---|---|---|
 | `priklad-s-hr/` | Vzorová firma (fiktivní) | `skupina.json` s jednou firmou s HR oddělením; vzor pro jednu firmu a testy |
+| `priklad-bez-hr/` | Vzorová dílna (fiktivní) | `skupina.json` s jednou firmou bez HR oddělení (`hrOddeleni: false`, kontakty na jednatele, mzdovou účetní a advokáta); vzor pro malou firmu a testy |
 | `priklad-skupina/` | Vzorová skupina, dvě fiktivní firmy | `skupina.json` se společným nastavením a sdíleným HR; vzor pro skupinu a testy |
 
 Složka obsahuje `skupina.json`: název skupiny (`skupina`), volitelně autora balíčku (`autor`, přepíše autora v `plugin.json`; bez něj zůstane autor obecné verze), společné nastavení (`spolecne`) a seznam firem (`firmy`). Položky jsou popsané v [README](../README.md#nastavení-firmy-a-skupiny-firem). Starší `firma.json` (jedna firma) skript dál přijme. Volitelný `MANUAL.md` ve složce nahradí v balíčku obecný manuál, volitelný `NOTICE` obecný NOTICE (držitel autorských práv balíčku).

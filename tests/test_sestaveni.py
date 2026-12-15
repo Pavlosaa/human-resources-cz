@@ -62,7 +62,7 @@ class TestValidace(unittest.TestCase):
 
     def test_konfigurace_v_repozitari_jsou_platne(self):
         slozky = sorted(NASAZENI.glob("*/skupina.json"))
-        self.assertGreaterEqual(len(slozky), 2)
+        self.assertGreaterEqual(len(slozky), 3)
         self.assertEqual(sorted(NASAZENI.glob("*/firma.json")), [])
         for f in slozky:
             with self.subTest(f.parent.name):
@@ -73,6 +73,15 @@ class TestValidace(unittest.TestCase):
         self.assertEqual(len(d["firmy"]), 1)
         self.assertIs(d["firmy"][0]["hrOddeleni"], True)
         self.assertTrue(d["firmy"][0]["kontakty"]["hr"])
+
+    def test_priklad_bez_hr(self):
+        d = nacti("priklad-bez-hr")
+        self.assertEqual(len(d["firmy"]), 1)
+        firma = d["firmy"][0]
+        self.assertIs(firma["hrOddeleni"], False)
+        self.assertIsNone(firma["kontakty"]["hr"])
+        self.assertTrue(firma["kontakty"]["vedeni"])
+        self.assertTrue(firma["kontakty"]["pravnik"])
 
     def test_neznama_polozka(self):
         d = copy.deepcopy(SABLONA)
@@ -153,7 +162,7 @@ class TestSlucovani(unittest.TestCase):
         self.assertNotEqual(vyroba["smernice"], sluzby["smernice"])
 
     def test_vysledek_ma_tvar_sablony_a_je_platny(self):
-        for slozka in ("priklad-s-hr", "priklad-skupina"):
+        for slozka in ("priklad-s-hr", "priklad-bez-hr", "priklad-skupina"):
             for firma in sestav.rozres(nacti(slozka)):
                 with self.subTest(f"{slozka}/{firma['id']}"):
                     self.assertEqual(list(firma), list(SABLONA))
@@ -241,6 +250,14 @@ class TestSestaveni(unittest.TestCase):
         self.assertIs(json.loads(soubory["reference/firmy/vzorova-firma.json"])["hrOddeleni"], True)
         for jmeno, data in soubory.items():
             if jmeno not in sestav.POVOLENA_JMENA_V:
+                self.assertNotIn("Vzorová výroba".encode(), data, jmeno)
+
+    def test_balicek_firmy_bez_hr_neobsahuje_jinou_firmu(self):
+        soubory = self.obsah(sestav.sestav(NASAZENI / "priklad-bez-hr", self.tmp))
+        self.assertIs(json.loads(soubory["reference/firmy/vzorova-dilna.json"])["hrOddeleni"], False)
+        for jmeno, data in soubory.items():
+            if jmeno not in sestav.POVOLENA_JMENA_V:
+                self.assertNotIn("Vzorová firma".encode(), data, jmeno)
                 self.assertNotIn("Vzorová výroba".encode(), data, jmeno)
 
     def test_stara_konfigurace_se_prevede(self):
